@@ -94,7 +94,7 @@ I write about the decisions behind customer-facing AI and measurement systems. T
 
 ## GitHub stats
 
-[![GitHub activity for DUYTRUYENTHONG: public contributions in the rolling year, public repositories, and pinned projects.](assets/github-stats-3e280a07128e.svg)](https://github.com/DUYTRUYENTHONG)
+[![GitHub activity for DUYTRUYENTHONG: public contributions in the rolling year, public repositories, and pinned projects.](assets/github-stats-d12c4c9f13d5.svg)](https://github.com/DUYTRUYENTHONG)
 
 The card uses GitHub's contribution calendar and repository data. It counts public contributions; the owner's signed-in graph may also include private activity. It shows its last refresh date and is not a code-quality or impact score. [View the contribution activity on GitHub](https://github.com/DUYTRUYENTHONG?tab=overview).
 
